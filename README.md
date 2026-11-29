@@ -16,4 +16,4 @@ More coursework projects are coming (class balancing, clustering, neural network
 
 ## Tools I use
 
-Python, pandas, NumPy, scikit-learn, matplotlib, Jupyter, Git and GitHub.
+Python, pandas, NumPy, scikit-learn, matplotlib, Jupyter, PostgreSQL, SQL, DBeaver, Power BI, Git and GitHub.
