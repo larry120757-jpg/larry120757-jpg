@@ -9,6 +9,8 @@ I'm using this GitHub to rebuild my university projects in English and learn how
 - [**market-basket-analysis**](https://github.com/larry120757-jpg/market-basket-analysis): Apriori and FP-Growth written from scratch in Python, with support, confidence and lift on a small shopping dataset.
 - [**dimensionality-reduction**](https://github.com/larry120757-jpg/dimensionality-reduction): t-SNE, UMAP, TriMAP and PaCMAP compared on two datasets, with different parameters and scalings.
 - [**flask-todo-app**](https://github.com/larry120757-jpg/flask-todo-app): a simple to-do web app made with Flask.
+- - [fitness-postgresql-database](https://github.com/larry120757-jpg/fitness-postgresql-database): a normalised PostgreSQL database built from fitness tracking data, with SQL queries, views, a function and a trigger
+- [fitness-data-warehouse](https://github.com/larry120757-jpg/fitness-data-warehouse): the same data modelled five ways (Inmon, star, snowflake, Data Vault, Anchor), with partitioning, data marts and a Power BI dashboard
 
 More coursework projects are coming (class balancing, clustering, neural networks for time series).
 
