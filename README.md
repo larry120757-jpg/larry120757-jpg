@@ -11,9 +11,10 @@ I'm using this GitHub to rebuild my university projects in English and learn how
 - [**flask-todo-app**](https://github.com/larry120757-jpg/flask-todo-app): a simple to-do web app made with Flask.
 - - [fitness-postgresql-database](https://github.com/larry120757-jpg/fitness-postgresql-database): a normalised PostgreSQL database built from fitness tracking data, with SQL queries, views, a function and a trigger
 - [fitness-data-warehouse](https://github.com/larry120757-jpg/fitness-data-warehouse): the same data modelled five ways (Inmon, star, snowflake, Data Vault, Anchor), with partitioning, data marts and a Power BI dashboard
+- - [class-balancing-smote](https://github.com/larry120757-jpg/class-balancing-smote): SMOTE, Borderline-SMOTE and SMOTENC compared on a small unbalanced medical dataset, with a cleaned-up version of the original coursework
 
-More coursework projects are coming (class balancing, clustering, neural networks for time series).
+More coursework projects are coming
 
 ## Tools I use
 
-Python, pandas, NumPy, scikit-learn, matplotlib, Jupyter, PostgreSQL, SQL, DBeaver, Power BI, Git and GitHub.
+Python, pandas, NumPy, scikit-learn, matplotlib, Jupyter, machine-learning, PostgreSQL, SQL, DBeaver, Power BI, Git and GitHub.
